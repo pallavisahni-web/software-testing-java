@@ -1,9 +1,21 @@
 package com.software.testingjava.domain;
-import java.util.ArrayList;
-import java.util.List;
+
+import java.util.HashMap;
+import java.util.Map;
 
 public class ShoppingCart {
-    public void addItem(String sku, int quantity) {}
-    public int getTotalQuantity() { return 0; }
-    public boolean containsItem(String sku) { return false; }
+
+    private final Map<String, Integer> items = new HashMap<>();
+
+    public void addItem(String code, int qty) {
+        items.put(code, items.getOrDefault(code, 0) + qty);
+    }
+
+    public boolean containsItem(String code) {
+        return items.containsKey(code);
+    }
+
+    public int getTotalQuantity() {
+        return items.values().stream().mapToInt(i -> i).sum();
+    }
 }

@@ -27,8 +27,7 @@ class TestDoublesWorkshopTest {
         // Arrange
         FakeInventoryService fakeInventoryService = new FakeInventoryService();
         fakeInventoryService.put("BOOK-1", 5);
-        StubPaymentService stubPaymentService = new StubPaymentService();
-        RecordingNotificationService notificationService = new RecordingNotificationService();
+         StubPaymentService stubPaymentService = new StubPaymentService();RecordingNotificationService notificationService = new RecordingNotificationService();
         OrderService orderService = new OrderService(fakeInventoryService, stubPaymentService, notificationService);
         Order order = sampleOrder();
 

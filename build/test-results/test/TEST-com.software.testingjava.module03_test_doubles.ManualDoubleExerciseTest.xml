@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.software.testingjava.module03_test_doubles.ManualDoubleExerciseTest" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-04-14T15:41:20.928Z" hostname="OLX-JT69CW52LD" time="0.012">
+  <properties/>
+  <testcase name="shouldProcessInvoiceWithTax()" classname="com.software.testingjava.module03_test_doubles.ManualDoubleExerciseTest" time="0.008">
+    <failure message="org.opentest4j.AssertionFailedError: expected: &lt;108.00&gt; but was: &lt;108.0000&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected: &lt;108.00&gt; but was: &lt;108.0000&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at com.software.testingjava.module03_test_doubles.ManualDoubleExerciseTest.shouldProcessInvoiceWithTax(ManualDoubleExerciseTest.java:61)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

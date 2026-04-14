@@ -7,7 +7,7 @@ public class OrderItem {
     private final String sku;
     private final int quantity;
     private final BigDecimal unitPrice;
-
+    private BigDecimal price;
     public OrderItem(String sku, int quantity, BigDecimal unitPrice) {
         if (quantity <= 0) {
             throw new IllegalArgumentException("Quantity must be greater than zero");
@@ -32,5 +32,9 @@ public class OrderItem {
 
     public BigDecimal totalPrice() {
         return unitPrice.multiply(BigDecimal.valueOf(quantity));
+    }
+
+    public BigDecimal getPrice() {
+        return price;
     }
 }
